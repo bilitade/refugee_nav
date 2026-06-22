@@ -1,0 +1,44 @@
+{
+  "so": {
+    "RSD": "Go-ganacsiga Xaaladda Qaxoontiga (RSD)",
+    "UNHCR": "Hay'adda Qaramada Midoobey ee Qaxootiga (UNHCR)",
+    "asylum": "magangalyo",
+    "refugee status": "xaaladda qaxoontiga",
+    "registration": "diiwaangelinta",
+    "interview": "wareysiga",
+    "appeal": "ka caabashada go'aanka",
+    "deportation": "masaafurid",
+    "prima facie": "caddeynta aasaasiga ah",
+    "affidavit": "qaaliga (bayaan xog-ogaal ah)"
+  },
+  "ti": {
+    "RSD": "ናይ ስደተኛ ደረጃ ምቁጻር (RSD)",
+    "UNHCR": "ሕቡራት ሃገራት ሓለቃ ስደተኛታት (UNHCR)",
+    "asylum": "ዑቕባ",
+    "refugee status": "ደረጃ ስደተኛ",
+    "registration": "ምዝገባ",
+    "interview": "ቃለ-መሕትት",
+    "appeal": "ይግባይ",
+    "affidavit": "ፍርዳዊ ምስክርነት"
+  },
+  "am": {
+    "RSD": "የስደተኛ ሁኔታ ጥናት (RSD)",
+    "UNHCR": "የተባበሩት መንግስታት የስደተኞች ኮሚሽን (UNHCR)",
+    "asylum": "ጥገኝነት",
+    "refugee status": "የስደተኛ ሁኔታ",
+    "registration": "ምዝገባ",
+    "interview": "ቃለ-ምልልስ",
+    "appeal": "ይግባኝ",
+    "affidavit": "ቃለ-መሃላ ቃለ-ምስክርነት"
+  },
+  "ar": {
+    "RSD": "تحديد وضع اللاجئ (RSD)",
+    "UNHCR": "المفوضية السامية للأمم المتحدة لشؤون اللاجئين",
+    "asylum": "اللجوء",
+    "refugee status": "وضع اللاجئ",
+    "registration": "التسجيل",
+    "interview": "المقابلة",
+    "appeal": "الاستئناف",
+    "affidavit": "إفادة مُقسَم عليها"
+  }
+}

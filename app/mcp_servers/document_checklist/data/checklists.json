@@ -1,0 +1,58 @@
+{
+  "checklists": {
+    "initial_registration": {
+      "required_documents": [
+        "Any government-issued ID from your home country (or declaration of having none)",
+        "UNHCR registration appointment slip (if you have one)"
+      ],
+      "family_additions": [
+        "List of family members: full names, dates of birth, relationship",
+        "Birth certificates for children under 18 (or affidavit)"
+      ],
+      "notes": [
+        "You cannot be turned away for having no documents.",
+        "Registration is always free. Report anyone asking for payment.",
+        "Bring food and water — wait times can be 4-6 hours."
+      ],
+      "typical_timeline": "Same day to 3 business days"
+    },
+
+    "rsd_preparation": {
+      "required_documents": [
+        "UNHCR registration card or attestation slip",
+        "Written personal statement (your story of why you left)",
+        "Any evidence: photos, news articles, medical reports, letters",
+        "Documents proving your nationality if available"
+      ],
+      "family_additions": [
+        "Birth certificate or affidavit for each child",
+        "Marriage certificate or affidavit",
+        "Written statement for any family members who cannot attend"
+      ],
+      "notes": [
+        "You have the right to a free interpreter. Request one in writing before your interview.",
+        "It is OK to say 'I don't remember the exact date' — estimate as best you can.",
+        "You can bring a support person to wait outside the interview room.",
+        "If you feel too distressed to continue, you can ask for a break."
+      ],
+      "typical_timeline": "Interview within 1-2 years of registration; decision within 3-12 months after interview"
+    },
+
+    "default": {
+      "required_documents": [
+        "UNHCR card or registration slip",
+        "Any personal identity document",
+        "Completed application form (obtainable at the relevant office)"
+      ],
+      "family_additions": [
+        "Documents for each family member",
+        "Proof of family relationships"
+      ],
+      "notes": [
+        "All UNHCR services are free of charge.",
+        "If you are told to pay, report it to the UNHCR helpline: +251-11-544-1400"
+      ],
+      "typical_timeline": "Varies by procedure"
+    }
+  }
+}

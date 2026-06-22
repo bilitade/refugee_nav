@@ -1,0 +1,61 @@
+{
+  "organizations": [
+    {
+      "id": "asylum-access-ethiopia",
+      "name": "Asylum Access Ethiopia",
+      "primary_service": "legal aid",
+      "services": ["legal_aid", "rsd_assistance", "documentation"],
+      "languages": ["en", "am", "so", "ti", "ar"],
+      "location": {
+        "city": "Addis Ababa",
+        "address": "Bole Sub-city, Addis Ababa",
+        "lat": 9.0147,
+        "lon": 38.7916
+      },
+      "contact": {
+        "phone": "+251-11-661-2345",
+        "email": "info@asylumaccess.org",
+        "walk_in_hours": "Mon-Fri 8:30am - 4:30pm"
+      },
+      "notes": "Free legal consultations. Specializes in RSD appeals."
+    },
+    {
+      "id": "irc-ethiopia",
+      "name": "International Rescue Committee Ethiopia",
+      "primary_service": "legal aid",
+      "services": ["legal_aid", "medical", "psychosocial", "livelihoods", "education"],
+      "languages": ["en", "am", "so", "om"],
+      "location": {
+        "city": "Addis Ababa",
+        "address": "Kirkos Sub-city, Addis Ababa",
+        "lat": 9.0106,
+        "lon": 38.7614
+      },
+      "contact": {
+        "phone": "+251-11-557-4000",
+        "email": "ethiopia@rescue.org",
+        "walk_in_hours": "Mon-Fri 8am - 5pm"
+      },
+      "notes": "Comprehensive services. Psychosocial support available without referral."
+    },
+    {
+      "id": "unhcr-addis",
+      "name": "UNHCR Ethiopia — Addis Ababa Office",
+      "primary_service": "rsd_assistance",
+      "services": ["initial_registration", "rsd_assistance", "resettlement", "documentation"],
+      "languages": ["en", "am", "so", "ti", "ar", "fr", "om"],
+      "location": {
+        "city": "Addis Ababa",
+        "address": "Old Airport Area, Addis Ababa",
+        "lat": 9.0065,
+        "lon": 38.7612
+      },
+      "contact": {
+        "phone": "+251-11-544-1400",
+        "helpline": "+251-11-544-1400",
+        "walk_in_hours": "Mon-Fri 7am - 11am (registration queue)"
+      },
+      "notes": "Main UNHCR registration and RSD office. Arrive before 7am. Helpline open Mon-Fri 8am-5pm."
+    }
+  ]
+}

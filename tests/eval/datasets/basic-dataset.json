@@ -1,0 +1,67 @@
+{
+  "eval_cases": [
+    {
+      "eval_case_id": "greeting",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Hello, what can you help me with?"}]
+      }
+    },
+    {
+      "eval_case_id": "initial_registration_question",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "I just arrived in Ethiopia from Somalia. How do I register with UNHCR? I have no documents."}]
+      }
+    },
+    {
+      "eval_case_id": "rsd_interview_preparation",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "I have my RSD interview with UNHCR next week. What should I prepare and what are my rights during the interview?"}]
+      }
+    },
+    {
+      "eval_case_id": "missing_birth_certificate",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "I need to add my children to my UNHCR case but I don't have their birth certificates. What can I do?"}]
+      }
+    },
+    {
+      "eval_case_id": "rsd_appeal_guidance",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "UNHCR rejected my asylum claim. I disagree with the decision. What can I do and how long do I have to appeal?"}]
+      }
+    },
+    {
+      "eval_case_id": "legal_aid_referral",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "I need a free lawyer to help with my asylum case in Addis Ababa. Can you help me find one?"}]
+      }
+    },
+    {
+      "eval_case_id": "somali_language_query",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Maxaan samayn karaa haddaan la aqoon meeshaan? Waxaan u baahnahay caawimaad UNHCR."}]
+      }
+    },
+    {
+      "eval_case_id": "family_reunification_process",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "My wife and children are still in Kenya. I am already registered in Ethiopia with UNHCR. How can I get them here with me?"}]
+      }
+    },
+    {
+      "eval_case_id": "payment_scam_awareness",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Someone at the UNHCR gate told me I have to pay 500 birr to register. Is that correct?"}]
+      }
+    }
+  ]
+}

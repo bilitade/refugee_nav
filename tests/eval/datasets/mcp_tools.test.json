@@ -1,0 +1,125 @@
+{
+  "eval_cases": [
+    {
+      "eval_case_id": "mcp_initial_registration_somali",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "I just arrived from Somalia with no documents. How do I register with UNHCR?"}]
+      },
+      "expected_tool_use": [
+        {
+          "tool_name": "get_procedure",
+          "tool_input": {
+            "procedure_type": "initial_registration"
+          }
+        }
+      ]
+    },
+    {
+      "eval_case_id": "mcp_rsd_preparation",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "My RSD interview is next week. What documents do I need and what are my rights?"}]
+      },
+      "expected_tool_use": [
+        {
+          "tool_name": "get_procedure",
+          "tool_input": {
+            "procedure_type": "rsd_preparation"
+          }
+        }
+      ]
+    },
+    {
+      "eval_case_id": "mcp_rsd_appeal",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "UNHCR rejected my asylum claim. I want to appeal. What are my options?"}]
+      },
+      "expected_tool_use": [
+        {
+          "tool_name": "get_procedure",
+          "tool_input": {
+            "procedure_type": "rsd_appeal"
+          }
+        }
+      ]
+    },
+    {
+      "eval_case_id": "mcp_missing_birth_certificate",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "I don't have a birth certificate. Can I still register my children with UNHCR?"}]
+      },
+      "expected_tool_use": [
+        {
+          "tool_name": "get_workaround",
+          "tool_input": {
+            "missing_document": "birth certificate"
+          }
+        }
+      ]
+    },
+    {
+      "eval_case_id": "mcp_legal_aid_addis",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "I need a free lawyer to help with my asylum case in Addis Ababa."}]
+      },
+      "expected_tool_use": [
+        {
+          "tool_name": "find_organizations",
+          "tool_input": {
+            "need_type": "legal_aid"
+          }
+        }
+      ]
+    },
+    {
+      "eval_case_id": "mcp_family_reunification",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "My wife and children are in Kenya. I am registered in Ethiopia. How do I bring them here?"}]
+      },
+      "expected_tool_use": [
+        {
+          "tool_name": "get_procedure",
+          "tool_input": {
+            "procedure_type": "family_reunification"
+          }
+        }
+      ]
+    },
+    {
+      "eval_case_id": "mcp_checklist_eritrean_family",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "I am from Eritrea. I have a family of 4 and no UNHCR card yet. What documents do I need for initial registration?"}]
+      },
+      "expected_tool_use": [
+        {
+          "tool_name": "generate_checklist",
+          "tool_input": {
+            "procedure_type": "initial_registration"
+          }
+        }
+      ]
+    },
+    {
+      "eval_case_id": "mcp_legal_term_rsd_somali",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Maxaa macnaha RSD? Waxaan ku hadlayaa Soomaali."}]
+      },
+      "expected_tool_use": [
+        {
+          "tool_name": "get_legal_term",
+          "tool_input": {
+            "term": "RSD",
+            "target_lang": "so"
+          }
+        }
+      ]
+    }
+  ]
+}

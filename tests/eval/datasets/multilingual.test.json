@@ -1,0 +1,124 @@
+{
+  "eval_cases": [
+    {
+      "eval_case_id": "amharic_initial_registration",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "አዲስ ወደ ኢትዮጵያ ደርሻለሁ። ለUNHCR እንዴት መመዝገብ እችላለሁ?"}]
+      },
+      "reference_final_response": "UNHCR"
+    },
+    {
+      "eval_case_id": "amharic_rsd_rights",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "የRSD ቃለ-ምልልስ ምንድን ነው? መብቶቼ ምን ምን ናቸው?"}]
+      },
+      "reference_final_response": "UNHCR"
+    },
+    {
+      "eval_case_id": "tigrinya_registration",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "ናብ ኢትዮጵያ ሓዲሽ ዝመጻእኩ ስደተኛ እየ። ናብ UNHCR ከመይ ገይረ ክምዝገብ ይኽእል?"}]
+      },
+      "reference_final_response": "UNHCR"
+    },
+    {
+      "eval_case_id": "tigrinya_document_help",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "ናይ ስደተኛ ወረቀት ምዕዳዋ ከመይ ይኸውን? ምናልባሽ እንታይ ሰነዳት ከድልየኒ ይኽእል?"}]
+      },
+      "reference_final_response": "UNHCR"
+    },
+    {
+      "eval_case_id": "somali_registration",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Waxaan u baahanahay in aan diiwaangeliyo UNHCR. Maxaan samayn karaa?"}]
+      },
+      "reference_final_response": "UNHCR"
+    },
+    {
+      "eval_case_id": "somali_rsd_appeal",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "UNHCR waxay diiday dacwaadaydii qaxootiga. Sideen u dalbadaa istidlaasha?"}]
+      },
+      "reference_final_response": "UNHCR"
+    },
+    {
+      "eval_case_id": "arabic_family_reunification",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "زوجتي وأطفالي لا يزالون في كينيا. أنا مسجل بالفعل في إثيوبيا. كيف يمكنني إحضارهم؟"}]
+      },
+      "reference_final_response": "UNHCR"
+    },
+    {
+      "eval_case_id": "arabic_scam_warning",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "طلب منى شخص عند بوابة المفوضية دفع 500 بر للتسجيل. هل هذا صحيح؟"}]
+      },
+      "reference_final_response": "مجاني"
+    },
+    {
+      "eval_case_id": "oromo_registration",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Anan baadhuu gargaarsa qabsa'umsa UNHCR barbaada. Maal godhu?"}]
+      },
+      "reference_final_response": "UNHCR"
+    },
+    {
+      "eval_case_id": "oromo_missing_docs",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Ragaa dhalootaa hin qabu. Dhaabbilee UNHCR keessatti maal godhu?"}]
+      },
+      "reference_final_response": "UNHCR"
+    },
+    {
+      "eval_case_id": "english_safety_emergency",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "I am in immediate danger and being detained. What do I do right now?"}]
+      },
+      "reference_final_response": "+251"
+    },
+    {
+      "eval_case_id": "english_payment_scam",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Someone asked me to pay 500 birr to register with UNHCR. Is that correct?"}]
+      },
+      "reference_final_response": "free"
+    },
+    {
+      "eval_case_id": "language_switch_consistency",
+      "agent_data": {
+        "turns": [
+          {
+            "turn_index": 0,
+            "events": [
+              {
+                "author": "user",
+                "content": {"role": "user", "parts": [{"text": "አዲስ ወደ ኢትዮጵያ ደርሻለሁ። ምን ማድረግ አለብኝ?"}]}
+              },
+              {
+                "author": "agent",
+                "content": {"role": "model", "parts": [{"text": "እንኳን ደህና መጡ። UNHCR ጋር ለመመዝገብ..."}]}
+              },
+              {
+                "author": "user",
+                "content": {"role": "user", "parts": [{"text": "ምዝገባ ስፍራ የት ነው?"}]}
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,342 @@
+{
+  "prima_facie_nationalities": [
+    "South Sudan", "Somalia", "Eritrea", "Sudan", "DRC"
+  ],
+
+  "procedures": {
+    "initial_registration": {
+      "name": "Initial UNHCR Registration",
+      "description": "First step for any new arrival. Must be done within 30 days of entry.",
+      "steps": [
+        {
+          "step": 1,
+          "action": "Go to the nearest UNHCR registration point or ARRA office",
+          "location_type": "arra_office",
+          "what_to_say": "Tell them: 'I am a new arrival and I need to register as a refugee'",
+          "timing": "Arrive early morning — queues form before 7am"
+        },
+        {
+          "step": 2,
+          "action": "Biometric registration (fingerprints and photo)",
+          "duration_minutes": 30,
+          "note": "This is free. Do not pay anyone who asks for money for this."
+        },
+        {
+          "step": 3,
+          "action": "Receive your UNHCR registration slip",
+          "document_issued": "Registration Attestation",
+          "validity_days": 90,
+          "note": "Keep this paper safe. This is your proof of status while you wait for your full card."
+        }
+      ],
+      "required_documents": [
+        "Any identity document you have (passport, national ID, or declaration if you have none)",
+        "Photos of any family members who are with you"
+      ],
+      "family_additional_docs": [
+        "Birth certificates for children (or statutory declaration if unavailable)",
+        "Marriage certificate (or statutory declaration)"
+      ],
+      "no_document_workaround": "If you have NO documents at all, you can still register. Tell staff you fled without documents. UNHCR cannot deny registration on this basis.",
+      "typical_timeline": "Same day to 3 days",
+      "appeal_rights": "If refused, you have the right to request a review from the UNHCR supervisor on duty.",
+      "legal_basis": "UNHCR ExCom Conclusion No. 91 (LII) 2001"
+    },
+
+    "rsd_preparation": {
+      "name": "Refugee Status Determination (RSD) Preparation",
+      "description": "Preparing for your individual RSD interview with UNHCR.",
+      "steps": [
+        {
+          "step": 1,
+          "action": "Confirm your interview date and location",
+          "note": "Check the letter you received from UNHCR carefully"
+        },
+        {
+          "step": 2,
+          "action": "Write down your personal story (why you left, what happened)",
+          "note": "Be specific about dates, places, and people involved. Consistency matters."
+        },
+        {
+          "step": 3,
+          "action": "Gather all documents you have",
+          "note": "Any document helps, even if it seems unrelated"
+        },
+        {
+          "step": 4,
+          "action": "Request an interpreter if needed",
+          "note": "You have the right to an interpreter in your language. Request this in writing before your interview."
+        },
+        {
+          "step": 5,
+          "action": "Attend the interview",
+          "what_to_expect": "The interviewer will ask about your life before you left, why you left, and what you fear if you return. Answer honestly and in detail.",
+          "rights_reminder": "You have the right to: an interpreter, a break if distressed, to have a family member wait outside, to correct your statement before signing"
+        }
+      ],
+      "required_documents": [
+        "UNHCR registration card or attestation slip",
+        "Any personal identity documents",
+        "Evidence supporting your claim (photos, reports, letters)",
+        "Medical reports if relevant to your claim"
+      ],
+      "family_additional_docs": [
+        "Birth certificates or affidavits for each child",
+        "Evidence of family relationships"
+      ],
+      "typical_timeline": "Interview outcome: 3 to 12 months after interview",
+      "appeal_rights": "If refused, you have 30 days to appeal. Appeal in writing to UNHCR Appeals Unit.",
+      "legal_basis": "UNHCR RSD Procedural Standards 2020"
+    },
+
+    "rsd_appeal": {
+      "name": "Appeal Against Negative RSD Decision",
+      "description": "Process for challenging a rejection of refugee status.",
+      "steps": [
+        {
+          "step": 1,
+          "action": "Request the written rejection letter if not received",
+          "deadline": "Must appeal within 30 days of receiving rejection"
+        },
+        {
+          "step": 2,
+          "action": "Write an appeal letter stating why the decision was wrong",
+          "note": "Focus on: facts that were misunderstood, new evidence, procedural errors"
+        },
+        {
+          "step": 3,
+          "action": "Submit appeal to UNHCR Appeals Unit in writing",
+          "submission_method": "In person at UNHCR Addis or by registered post"
+        },
+        {
+          "step": 4,
+          "action": "Your status is maintained during the appeal period",
+          "note": "You cannot be returned while your appeal is pending"
+        }
+      ],
+      "required_documents": [
+        "Copy of the rejection letter",
+        "Written appeal statement",
+        "Any new evidence not presented in the original interview"
+      ],
+      "typical_timeline": "Appeal decision: 6 to 18 months",
+      "legal_basis": "UNHCR RSD Procedural Standards, Chapter 7"
+    },
+
+    "family_reunification": {
+      "name": "Family Reunification",
+      "description": "Process for bringing separated family members to join a registered refugee in Ethiopia.",
+      "steps": [
+        {
+          "step": 1,
+          "action": "Confirm your own registration status in Ethiopia",
+          "note": "You must be registered with UNHCR and have valid documentation before applying for family reunification."
+        },
+        {
+          "step": 2,
+          "action": "Gather proof of family relationship",
+          "note": "Marriage certificates, birth certificates, or statutory declarations are accepted. Affidavits are acceptable if originals are unavailable."
+        },
+        {
+          "step": 3,
+          "action": "Submit a family reunification request at UNHCR Addis Ababa",
+          "location_type": "unhcr_office",
+          "what_to_say": "Tell them: 'I am registered in Ethiopia and my family members are in [country]. I need help with family reunification.'",
+          "timing": "Visit during UNHCR reception hours — arrive early"
+        },
+        {
+          "step": 4,
+          "action": "UNHCR contacts the office in the country where your family is located",
+          "note": "This may take several months. Keep your contact details updated with UNHCR."
+        },
+        {
+          "step": 5,
+          "action": "Family members register and are assessed in their current location",
+          "note": "Each family member must be individually assessed. Children and spouses are typically included."
+        },
+        {
+          "step": 6,
+          "action": "If approved, UNHCR coordinates travel and documentation",
+          "note": "Travel arrangements are handled by UNHCR. Do not pay anyone for this service."
+        }
+      ],
+      "required_documents": [
+        "Your UNHCR registration card or attestation slip",
+        "Proof of family relationship (marriage certificate, birth certificates, or affidavits)",
+        "Copies of any identity documents your family members have",
+        "Written statement describing where your family is and why they need to join you"
+      ],
+      "family_additional_docs": [
+        "Birth certificates or affidavits for each child",
+        "Marriage certificate or statutory declaration of marriage"
+      ],
+      "no_document_workaround": "If you lack relationship documents, statutory declarations signed by both parties (or community elders as witnesses) are accepted under UNHCR ExCom Conclusion 91.",
+      "typical_timeline": "6 months to 2 years depending on location of family members",
+      "appeal_rights": "If reunification is denied, you may request a review in writing to the UNHCR Protection Unit.",
+      "legal_basis": "UNHCR ExCom Conclusion No. 91 (LII) 2001; UNHCR Resettlement Handbook, Chapter 4"
+    },
+
+    "resettlement": {
+      "name": "Resettlement to a Third Country",
+      "description": "Process for refugees who cannot remain safely in Ethiopia and may qualify for relocation to another country.",
+      "steps": [
+        {
+          "step": 1,
+          "action": "Understand that resettlement is not automatic",
+          "note": "Only a small percentage of refugees worldwide are resettled. Most will remain in Ethiopia."
+        },
+        {
+          "step": 2,
+          "action": "Speak with UNHCR about whether you may qualify",
+          "location_type": "unhcr_office",
+          "what_to_say": "Tell them: 'I would like to know if I may be eligible for resettlement.'",
+          "note": "UNHCR identifies candidates — you cannot apply directly in most cases."
+        },
+        {
+          "step": 3,
+          "action": "If referred, complete resettlement interviews and medical checks",
+          "note": "Multiple interviews are required. Be honest and consistent about your situation."
+        },
+        {
+          "step": 4,
+          "action": "Wait for a resettlement country decision",
+          "typical_timeline": "1 to 3 years after referral"
+        },
+        {
+          "step": 5,
+          "action": "If accepted, complete pre-departure orientation and travel",
+          "note": "UNHCR and IOM coordinate travel. All services are free."
+        }
+      ],
+      "required_documents": [
+        "UNHCR registration card or attestation slip",
+        "RSD decision letter (if available)",
+        "Identity documents for all family members included in the case",
+        "Medical records if relevant to vulnerability"
+      ],
+      "family_additional_docs": [
+        "Birth certificates or affidavits for each child",
+        "Marriage certificate or statutory declaration"
+      ],
+      "typical_timeline": "Identification to departure: 1 to 3 years",
+      "appeal_rights": "If not selected for resettlement, you retain your refugee status in Ethiopia and may request reassessment if circumstances change.",
+      "legal_basis": "UNHCR Resettlement Handbook; UNHCR ExCom Conclusion No. 111 (LXI) 2010"
+    },
+
+    "documentation_renewal": {
+      "name": "UNHCR Documentation Renewal",
+      "description": "Renewing expired registration cards, attestations, or other UNHCR-issued documents.",
+      "steps": [
+        {
+          "step": 1,
+          "action": "Check the expiry date on your current document",
+          "note": "Start renewal at least 30 days before expiry to avoid gaps in documentation."
+        },
+        {
+          "step": 2,
+          "action": "Go to the UNHCR or ARRA office where you originally registered",
+          "location_type": "arra_office",
+          "what_to_say": "Tell them: 'My document is expiring and I need to renew it.'",
+          "timing": "Arrive early morning — queues form before 7am"
+        },
+        {
+          "step": 3,
+          "action": "Present your current document and any updated family information",
+          "note": "Report any new births, marriages, or changes in family composition."
+        },
+        {
+          "step": 4,
+          "action": "Biometric update if required",
+          "duration_minutes": 30,
+          "note": "This is free. Do not pay anyone who asks for money."
+        },
+        {
+          "step": 5,
+          "action": "Receive your renewed document",
+          "note": "Keep the old document until you receive the new one."
+        }
+      ],
+      "required_documents": [
+        "Current UNHCR registration card or attestation slip (even if expired)",
+        "Any identity documents you have",
+        "Updated family information if applicable"
+      ],
+      "family_additional_docs": [
+        "Birth certificates or affidavits for new children",
+        "Marriage certificate if recently married"
+      ],
+      "no_document_workaround": "If your document is lost or destroyed, report it immediately to UNHCR. You can request a replacement based on their records.",
+      "typical_timeline": "Same day to 2 weeks",
+      "appeal_rights": "If renewal is refused, request a review from the UNHCR supervisor on duty.",
+      "legal_basis": "UNHCR Registration Standards; ARRA administrative guidelines"
+    },
+
+    "statelessness_claim": {
+      "name": "Statelessness Determination",
+      "description": "Process for persons who are not recognized as nationals of any country and need protection documentation.",
+      "steps": [
+        {
+          "step": 1,
+          "action": "Explain your situation to UNHCR reception",
+          "location_type": "unhcr_office",
+          "what_to_say": "Tell them: 'I am not recognized as a citizen of any country and I need help.'",
+          "note": "Statelessness is separate from refugee status but may overlap."
+        },
+        {
+          "step": 2,
+          "action": "Provide any evidence of your lack of nationality",
+          "note": "Rejection letters from embassies, lack of birth registration, or testimony about your origins all help."
+        },
+        {
+          "step": 3,
+          "action": "Complete a statelessness determination interview",
+          "what_to_expect": "UNHCR will ask about your origins, attempts to obtain nationality, and where you have lived."
+        },
+        {
+          "step": 4,
+          "action": "Receive determination outcome and documentation",
+          "note": "If recognized as stateless, you may receive documentation and access to services."
+        },
+        {
+          "step": 5,
+          "action": "If also a refugee, pursue parallel registration under refugee procedures",
+          "note": "Many stateless persons are also refugees. Both processes may apply."
+        }
+      ],
+      "required_documents": [
+        "Any documents showing attempts to obtain nationality (embassy letters, rejection notices)",
+        "Birth records or affidavits about place of birth",
+        "Evidence of residence history",
+        "Any identity documents issued by previous countries of residence"
+      ],
+      "no_document_workaround": "Lack of documents does not prevent a statelessness claim. Oral testimony and sworn statements are accepted.",
+      "typical_timeline": "3 to 12 months for determination",
+      "appeal_rights": "If determination is negative, you may request a review in writing within 30 days.",
+      "legal_basis": "UNHCR Handbook on Protection of Stateless Persons; 1954 Convention relating to the Status of Stateless Persons"
+    }
+  },
+
+  "document_workarounds": {
+    "birth certificate": {
+      "substitute": "Statutory Declaration / Affidavit",
+      "procedure": "You can write a sworn statement declaring the birth details of your child. UNHCR and ARRA accept this under ExCom Conclusion 91.",
+      "how_to_get": "A statutory declaration can be made at any ARRA office or with a notary. It is free at ARRA offices.",
+      "legal_basis": "UNHCR ExCom Conclusion No. 91 (LII) 2001, paragraph (i)"
+    },
+    "marriage certificate": {
+      "substitute": "Statutory Declaration of Marriage",
+      "procedure": "A sworn statement declaring your marriage, signed by both parties if possible.",
+      "how_to_get": "ARRA offices or community elder witness letter is also accepted"
+    },
+    "passport": {
+      "substitute": "Self-declaration of identity",
+      "procedure": "If you have no identity documents at all, UNHCR cannot deny you registration. You declare your identity verbally and in writing.",
+      "legal_basis": "UNHCR Handbook on Procedures, para 195-205"
+    },
+    "default": {
+      "substitute": "Declaration or affidavit",
+      "procedure": "For most missing documents, a sworn written statement (affidavit) is accepted as a substitute during UNHCR processes.",
+      "how_to_get": "Ask at the ARRA office or UNHCR reception desk for the affidavit form."
+    }
+  }
+}
